@@ -1,0 +1,9 @@
+node_modules
+dist
+*.local
+.DS_Store
+draft/*
+!draft/.gitignore
+
+skills-lock.json
+.agents
